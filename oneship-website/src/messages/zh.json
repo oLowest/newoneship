@@ -1,0 +1,261 @@
+{
+  "nav": {
+    "home": "首页",
+    "about": "关于我们",
+    "services": "服务",
+    "shipping": "运费计算",
+    "contact": "联系我们",
+    "cta": "获取免费报价"
+  },
+  "hero": {
+    "title": "我们采购，我们履约，你来增长",
+    "subtitle": "一站式跨境电商代发货解决方案，从采购到配送，全程为您服务",
+    "cta": "获取免费报价",
+    "ctaSecondary": "了解更多"
+  },
+  "platforms": {
+    "title": "与您喜爱的电商平台无缝集成"
+  },
+  "stats": {
+    "dailyOrders": "日处理订单",
+    "clients": "服务客户",
+    "warehouse": "仓库面积",
+    "shipped": "累计发货",
+    "countries": "全球覆盖",
+    "team": "团队规模"
+  },
+  "process": {
+    "title": "从下单到收货，只需 6 步",
+    "subtitle": "简单高效的代发货流程",
+    "step1": {
+      "title": "提交需求",
+      "desc": "发送产品链接或图片给我们"
+    },
+    "step2": {
+      "title": "采购寻源",
+      "desc": "我们找到最佳供应商和价格"
+    },
+    "step3": {
+      "title": "质检入库",
+      "desc": "双重质检，确保品质"
+    },
+    "step4": {
+      "title": "品牌包装",
+      "desc": "定制包装和品牌标识"
+    },
+    "step5": {
+      "title": "全球发货",
+      "desc": "多渠道物流配送"
+    },
+    "step6": {
+      "title": "客户签收",
+      "desc": "满意的终端客户"
+    }
+  },
+  "services": {
+    "title": "一站式服务，满足您的所有需求",
+    "subtitle": "从采购到配送，我们提供全方位的代发货解决方案",
+    "sourcing": {
+      "title": "产品采购",
+      "desc": "从中国供应商采购优质产品，获取最具竞争力的价格"
+    },
+    "warehouse": {
+      "title": "仓储管理",
+      "desc": "深圳、义乌两大仓储中心，20,000+ 平方米仓库面积"
+    },
+    "dropshipping": {
+      "title": "代发货服务",
+      "desc": "自动化订单处理，与 Shopify、WooCommerce 等平台无缝集成"
+    },
+    "branding": {
+      "title": "品牌定制",
+      "desc": "白标品牌服务，定制包装和品牌标识，建立消费者信任"
+    },
+    "shipping": {
+      "title": "全球物流",
+      "desc": "5-12 天全球配送，覆盖 200+ 国家和地区"
+    },
+    "api": {
+      "title": "API 集成",
+      "desc": "强大的 API 接口，轻松对接您的电商平台"
+    }
+  },
+  "customers": {
+    "title": "谁在使用 Oneship？",
+    "subtitle": "我们专注于帮助各类电商卖家实现业务增长",
+    "entrepreneur": {
+      "title": "代发货创业者",
+      "desc": "自动化库存跟踪，让您专注于增长"
+    },
+    "professional": {
+      "title": "电商专业人士",
+      "desc": "端到端订单处理，释放更多时间优化转化"
+    },
+    "influencer": {
+      "title": "社交媒体影响者",
+      "desc": "严格质检，保护您的声誉"
+    },
+    "brand": {
+      "title": "成长型品牌",
+      "desc": "白标品牌，建立消费者信任"
+    }
+  },
+  "whyUs": {
+    "title": "为什么选择 Oneship？",
+    "subtitle": "我们致力于为您提供最优质的代发货服务",
+    "team": {
+      "title": "专业团队",
+      "desc": "300+ 员工，日处理 5 万+ 订单"
+    },
+    "privacy": {
+      "title": "隐私物流",
+      "desc": "包裹追踪不显示中国来源"
+    },
+    "reliable": {
+      "title": "可靠履约",
+      "desc": "当天收货，当天发货"
+    },
+    "branding": {
+      "title": "品牌定制",
+      "desc": "白标品牌 + 定制包装"
+    },
+    "fast": {
+      "title": "快速配送",
+      "desc": "5-12 天全球送达"
+    },
+    "support": {
+      "title": "24/7 支持",
+      "desc": "专属客服，随时响应"
+    }
+  },
+  "testimonials": {
+    "title": "客户怎么说",
+    "subtitle": "来自全球客户的真实反馈"
+  },
+  "team": {
+    "title": "我们的团队",
+    "subtitle": "专业、高效、热情的 Oneship 团队"
+  },
+  "cta": {
+    "title": "准备好开始了吗？",
+    "subtitle": "立即获取免费报价，开启您的代发货之旅",
+    "button": "获取免费报价"
+  },
+  "footer": {
+    "description": "Oneship 是一家专注于跨境电商代发货的一站式服务商，从采购到配送，全程为您服务。",
+    "quickLinks": "快速链接",
+    "services": "服务",
+    "contact": "联系方式",
+    "address": "中国深圳市南山区科技园",
+    "phone": "+86 755 8888 8888",
+    "email": "hello@oneship.com",
+    "whatsapp": "+86 138 8888 8888",
+    "copyright": "© 2024 Oneship. 保留所有权利。"
+  },
+  "shipping": {
+    "title": "国际运费估算",
+    "subtitle": "估算从中国发往全球各国的国际运费",
+    "origin": "出发国家",
+    "destination": "目的国家",
+    "weight": "重量",
+    "channel": "运输渠道（可选）",
+    "allChannels": "全部渠道",
+    "calculate": "查询运费",
+    "resultsTitle": "运费查询结果",
+    "noResults": "未找到匹配的运费规则，请尝试其他路线或重量。",
+    "tableChannel": "渠道",
+    "tableType": "类型",
+    "tableUnitPrice": "单价",
+    "tableTotal": "总价",
+    "perKg": "kg",
+    "disclaimer": "以上价格为参考报价，实际费用可能因包裹尺寸、燃油附加费及季节性调整而有所变动。如需精确报价，请联系我们。",
+    "loadError": "加载运输数据失败，请稍后重试。",
+    "calcError": "计算运费失败，请检查输入后重试。",
+    "invalidInput": "请正确填写所有必填字段。"
+  },
+  "about": {
+    "heroTitle": "关于 Oneship",
+    "heroSubtitle": "您值得信赖的跨境电商代发货合作伙伴",
+    "story": {
+      "title": "我们的故事",
+      "p1": "Oneship 成立于 2018 年，总部位于中国深圳。我们从一个小型代发货团队起步，如今已发展成为拥有 300+ 员工、日处理 5 万+ 订单的专业服务商。",
+      "p2": "我们的使命是帮助全球电商卖家轻松实现业务增长，提供从产品采购到全球配送的一站式解决方案。"
+    },
+    "values": {
+      "title": "核心价值观",
+      "quality": {
+        "title": "质量",
+        "desc": "双重质检体系，确保每一件产品都符合标准"
+      },
+      "efficiency": {
+        "title": "效率",
+        "desc": "当天收货当天发货，快速响应客户需求"
+      },
+      "transparency": {
+        "title": "透明",
+        "desc": "实时库存和订单跟踪，让您随时掌握业务状态"
+      }
+    },
+    "timeline": {
+      "title": "发展历程",
+      "2018": "Oneship 成立于深圳",
+      "2019": "首个海外仓在美国上线",
+      "2020": "日处理订单突破 10,000 单",
+      "2021": "推出品牌定制服务",
+      "2022": "仓库面积扩展至 20,000+ 平方米",
+      "2023": "服务客户突破 3,000 家",
+      "2024": "全球覆盖 200+ 国家"
+    },
+    "warehouse": {
+      "title": "仓库展示",
+      "subtitle": "深圳、义乌两大仓储中心"
+    }
+  },
+  "contact": {
+    "heroTitle": "联系我们",
+    "heroSubtitle": "获取免费报价，开启您的代发货之旅",
+    "info": {
+      "title": "联系方式",
+      "address": "地址",
+      "phone": "电话",
+      "email": "邮箱",
+      "whatsapp": "WhatsApp",
+      "hours": "工作时间：周一至周六 9:00-18:00 (北京时间)"
+    },
+    "form": {
+      "title": "获取免费报价",
+      "name": "姓名",
+      "email": "邮箱",
+      "company": "公司名称",
+      "website": "网站 URL",
+      "productType": "产品类型",
+      "productTypePlaceholder": "请选择产品类型",
+      "orderVolume": "预估日订单量",
+      "orderVolumePlaceholder": "请选择订单量",
+      "message": "留言",
+      "messagePlaceholder": "请描述您的需求...",
+      "submit": "提交报价请求",
+      "success": "感谢您的咨询！我们将在 24 小时内回复您。",
+      "volumes": {
+        "1-50": "1-50 单/天",
+        "50-200": "50-200 单/天",
+        "200-500": "200-500 单/天",
+        "500-1000": "500-1000 单/天",
+        "1000+": "1000+ 单/天"
+      }
+    },
+    "faq": {
+      "title": "常见问题",
+      "q1": "Oneship 提供哪些服务？",
+      "a1": "我们提供产品采购、仓储管理、代发货、品牌定制、全球物流等一站式服务。",
+      "q2": "如何开始合作？",
+      "a2": "只需填写报价表单，我们的团队将在 24 小时内与您联系，了解您的具体需求。",
+      "q3": "支持哪些电商平台？",
+      "a3": "我们支持 Shopify、WooCommerce、Amazon、eBay、Etsy 等主流电商平台。",
+      "q4": "配送时效是多久？",
+      "a4": "全球配送时效为 5-12 天，具体取决于目的地国家。",
+      "q5": "是否提供品牌定制服务？",
+      "a5": "是的，我们提供白标品牌服务，包括定制包装、品牌标识等。"
+    }
+  }
+}

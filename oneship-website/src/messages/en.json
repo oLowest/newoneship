@@ -1,0 +1,261 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "shipping": "Shipping",
+    "contact": "Contact",
+    "cta": "Get a Free Quote"
+  },
+  "hero": {
+    "title": "We Source, We Fulfill, You Grow",
+    "subtitle": "One-stop cross-border e-commerce dropshipping solution, from sourcing to shipping",
+    "cta": "Get a Free Quote",
+    "ctaSecondary": "Learn More"
+  },
+  "platforms": {
+    "title": "Seamlessly integrated with your favorite e-commerce platforms"
+  },
+  "stats": {
+    "dailyOrders": "Daily Orders",
+    "clients": "Happy Clients",
+    "warehouse": "Warehouse Space",
+    "shipped": "Packages Shipped",
+    "countries": "Countries",
+    "team": "Team Members"
+  },
+  "process": {
+    "title": "From Order to Delivery in 6 Steps",
+    "subtitle": "Simple and efficient dropshipping process",
+    "step1": {
+      "title": "Submit Request",
+      "desc": "Send us product links or images"
+    },
+    "step2": {
+      "title": "Sourcing",
+      "desc": "We find the best suppliers and prices"
+    },
+    "step3": {
+      "title": "QC & Storage",
+      "desc": "Double quality check before storage"
+    },
+    "step4": {
+      "title": "Branding",
+      "desc": "Custom packaging and brand labels"
+    },
+    "step5": {
+      "title": "Shipping",
+      "desc": "Multi-channel global delivery"
+    },
+    "step6": {
+      "title": "Delivery",
+      "desc": "Happy end customers"
+    }
+  },
+  "services": {
+    "title": "All-in-One Services for Your Needs",
+    "subtitle": "From sourcing to shipping, we provide comprehensive dropshipping solutions",
+    "sourcing": {
+      "title": "Product Sourcing",
+      "desc": "Source quality products from Chinese suppliers at competitive prices"
+    },
+    "warehouse": {
+      "title": "Warehousing",
+      "desc": "Shenzhen and Yiwu warehouses, 20,000+ sqm storage space"
+    },
+    "dropshipping": {
+      "title": "Dropshipping",
+      "desc": "Automated order processing, seamless integration with Shopify, WooCommerce"
+    },
+    "branding": {
+      "title": "Branding",
+      "desc": "White-label service, custom packaging and brand identity"
+    },
+    "shipping": {
+      "title": "Global Shipping",
+      "desc": "5-12 days delivery to 200+ countries worldwide"
+    },
+    "api": {
+      "title": "API Integration",
+      "desc": "Powerful API for easy integration with your platforms"
+    }
+  },
+  "customers": {
+    "title": "Who Uses Oneship?",
+    "subtitle": "We help e-commerce sellers of all types grow their business",
+    "entrepreneur": {
+      "title": "Dropshipping Entrepreneurs",
+      "desc": "Automated inventory tracking, focus on growth"
+    },
+    "professional": {
+      "title": "E-commerce Professionals",
+      "desc": "End-to-end order processing, more time for optimization"
+    },
+    "influencer": {
+      "title": "Social Media Influencers",
+      "desc": "Strict QC to protect your reputation"
+    },
+    "brand": {
+      "title": "Growing Brands",
+      "desc": "White-label branding to build consumer trust"
+    }
+  },
+  "whyUs": {
+    "title": "Why Choose Oneship?",
+    "subtitle": "We are committed to providing the best dropshipping services",
+    "team": {
+      "title": "Professional Team",
+      "desc": "300+ staff, 50,000+ daily orders"
+    },
+    "privacy": {
+      "title": "Privacy Shipping",
+      "desc": "Tracking shows no China origin"
+    },
+    "reliable": {
+      "title": "Reliable Fulfillment",
+      "desc": "Same-day receiving and shipping"
+    },
+    "branding": {
+      "title": "Custom Branding",
+      "desc": "White-label + custom packaging"
+    },
+    "fast": {
+      "title": "Fast Delivery",
+      "desc": "5-12 days global shipping"
+    },
+    "support": {
+      "title": "24/7 Support",
+      "desc": "Dedicated support team always ready"
+    }
+  },
+  "testimonials": {
+    "title": "What Our Clients Say",
+    "subtitle": "Real feedback from customers worldwide"
+  },
+  "team": {
+    "title": "Our Team",
+    "subtitle": "Professional, efficient, and passionate"
+  },
+  "cta": {
+    "title": "Ready to Get Started?",
+    "subtitle": "Get a free quote now and start your dropshipping journey",
+    "button": "Get a Free Quote"
+  },
+  "footer": {
+    "description": "Oneship is a one-stop dropshipping service provider focused on cross-border e-commerce, from sourcing to shipping.",
+    "quickLinks": "Quick Links",
+    "services": "Services",
+    "contact": "Contact",
+    "address": "Nanshan District, Shenzhen, China",
+    "phone": "+86 755 8888 8888",
+    "email": "hello@oneship.com",
+    "whatsapp": "+86 138 8888 8888",
+    "copyright": "© 2024 Oneship. All rights reserved."
+  },
+  "shipping": {
+    "title": "International Shipping Rate Calculator",
+    "subtitle": "Estimate shipping costs from China to worldwide destinations",
+    "origin": "Origin Country",
+    "destination": "Destination Country",
+    "weight": "Weight",
+    "channel": "Channel (optional)",
+    "allChannels": "All Channels",
+    "calculate": "Calculate Shipping",
+    "resultsTitle": "Shipping Rates",
+    "noResults": "No matching rates found for this route and weight.",
+    "tableChannel": "Channel",
+    "tableType": "Type",
+    "tableUnitPrice": "Unit Price",
+    "tableTotal": "Total",
+    "perKg": "kg",
+    "disclaimer": "Rates are for reference only. Actual costs may vary based on package dimensions, fuel surcharges, and seasonal adjustments. Please contact us for a precise quote.",
+    "loadError": "Failed to load shipping data. Please try again later.",
+    "calcError": "Failed to calculate shipping. Please check your input and try again.",
+    "invalidInput": "Please fill in all required fields correctly."
+  },
+  "about": {
+    "heroTitle": "About Oneship",
+    "heroSubtitle": "Your trusted cross-border e-commerce dropshipping partner",
+    "story": {
+      "title": "Our Story",
+      "p1": "Oneship was founded in 2018 in Shenzhen, China. Starting as a small dropshipping team, we have grown into a professional service provider with 300+ employees and 50,000+ daily orders.",
+      "p2": "Our mission is to help e-commerce sellers worldwide grow their business with our one-stop solution from product sourcing to global shipping."
+    },
+    "values": {
+      "title": "Core Values",
+      "quality": {
+        "title": "Quality",
+        "desc": "Double QC system ensures every product meets standards"
+      },
+      "efficiency": {
+        "title": "Efficiency",
+        "desc": "Same-day receiving and shipping, fast response"
+      },
+      "transparency": {
+        "title": "Transparency",
+        "desc": "Real-time inventory and order tracking"
+      }
+    },
+    "timeline": {
+      "title": "Our Journey",
+      "2018": "Oneship founded in Shenzhen",
+      "2019": "First overseas warehouse in the US",
+      "2020": "Daily orders exceeded 10,000",
+      "2021": "Launched branding services",
+      "2022": "Warehouse expanded to 20,000+ sqm",
+      "2023": "Served 3,000+ clients",
+      "2024": "Global coverage to 200+ countries"
+    },
+    "warehouse": {
+      "title": "Warehouse Gallery",
+      "subtitle": "Shenzhen and Yiwu warehouse centers"
+    }
+  },
+  "contact": {
+    "heroTitle": "Contact Us",
+    "heroSubtitle": "Get a free quote and start your dropshipping journey",
+    "info": {
+      "title": "Contact Information",
+      "address": "Address",
+      "phone": "Phone",
+      "email": "Email",
+      "whatsapp": "WhatsApp",
+      "hours": "Business Hours: Mon-Sat 9:00-18:00 (Beijing Time)"
+    },
+    "form": {
+      "title": "Get a Free Quote",
+      "name": "Name",
+      "email": "Email",
+      "company": "Company Name",
+      "website": "Website URL",
+      "productType": "Product Type",
+      "productTypePlaceholder": "Select product type",
+      "orderVolume": "Estimated Daily Orders",
+      "orderVolumePlaceholder": "Select order volume",
+      "message": "Message",
+      "messagePlaceholder": "Describe your needs...",
+      "submit": "Submit Quote Request",
+      "success": "Thank you! We will respond within 24 hours.",
+      "volumes": {
+        "1-50": "1-50 orders/day",
+        "50-200": "50-200 orders/day",
+        "200-500": "200-500 orders/day",
+        "500-1000": "500-1000 orders/day",
+        "1000+": "1000+ orders/day"
+      }
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "q1": "What services does Oneship offer?",
+      "a1": "We offer product sourcing, warehousing, dropshipping, branding, and global shipping services.",
+      "q2": "How do I get started?",
+      "a2": "Simply fill out the quote form and our team will contact you within 24 hours.",
+      "q3": "Which e-commerce platforms do you support?",
+      "a3": "We support Shopify, WooCommerce, Amazon, eBay, Etsy, and other major platforms.",
+      "q4": "What is the shipping time?",
+      "a4": "Global shipping takes 5-12 days depending on the destination country.",
+      "q5": "Do you offer branding services?",
+      "a5": "Yes, we offer white-label services including custom packaging and brand labels."
+    }
+  }
+}
